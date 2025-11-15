@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Parallax Scroll — Project 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">MyScroll</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="snap-container">
+    <section id="home" class="hero section parallax">
+      <div class="hero-inner">
+        <h1>Parallax Landing</h1>
+        <p>Simple CSS parallax + scroll-snap example.</p>
+        <a class="btn" href="#about">Discover</a>
+      </div>
+    </section>
+
+    <section id="about" class="section content">
+      <h2>About</h2>
+      <p>Ye section scroll-snap aur centered content dikhata hai. Parallax background section ke beech mein achha contrast create karta hai.</p>
+    </section>
+
+    <section id="services" class="section parallax-alt">
+      <div class="hero-inner">
+        <h2>Services</h2>
+        <p>Minimal design, mobile friendly fallback, clean typography.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section content">
+      <h2>Contact</h2>
+      <p>Save these two files and open index.html — scroll karke dekhna!</p>
+      <form class="contact-form" onsubmit="return false;">
+        <input placeholder="Your name" />
+        <input placeholder="Email" />
+        <textarea placeholder="Message"></textarea>
+        <button class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2025 MyScroll — Parallax Demo
+  </footer>
+</body>
+</html>
